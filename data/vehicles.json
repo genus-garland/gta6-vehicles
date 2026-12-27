@@ -1,0 +1,749 @@
+[
+  {
+    "name": "Progen Emerus",
+    "type": "Машина",
+    "class": "Суперкар",
+    "speed": 8.3,
+    "where": "Чит, открывается после 10 испытаний с машинами",
+    "guide_slug": "samaya-bystraya-mashina-gta-6",
+    "guide_url": "https://gta6spot.ru/samaya-bystraya-mashina-gta-6/"
+  },
+  {
+    "name": "Pegassi Vitello",
+    "type": "Машина",
+    "class": "Суперкар",
+    "speed": 8.2,
+    "where": "Заказ Рэнди: гараж виллы на Flamingo Pkwy в Waning Sands",
+    "guide_slug": "spisok-rendi-gta-6",
+    "guide_url": "https://gta6spot.ru/spisok-rendi-gta-6/"
+  },
+  {
+    "name": "Piccia Furia",
+    "type": "Машина",
+    "class": "Суперкар",
+    "speed": 7.8,
+    "where": "Заказ Рэнди: гараж особняка на Palladia Ln, Peacock Estates",
+    "guide_slug": "spisok-rendi-gta-6",
+    "guide_url": "https://gta6spot.ru/spisok-rendi-gta-6/"
+  },
+  {
+    "name": "Bravado Gauntlet Hellfire",
+    "type": "Машина",
+    "class": "Маслкар",
+    "speed": 7.8,
+    "where": "Заказ Рэнди: свалка M7 к востоку от Boone Speedway",
+    "guide_slug": "spisok-rendi-gta-6",
+    "guide_url": "https://gta6spot.ru/spisok-rendi-gta-6/"
+  },
+  {
+    "name": "Pfister Comet S2",
+    "type": "Машина",
+    "class": "Спорткар",
+    "speed": 7.7,
+    "where": "Угон с улицы",
+    "guide_slug": "samaya-bystraya-mashina-gta-6",
+    "guide_url": "https://gta6spot.ru/samaya-bystraya-mashina-gta-6/"
+  },
+  {
+    "name": "Pegassi Tempesta",
+    "type": "Машина",
+    "class": "Суперкар",
+    "speed": 7.6,
+    "where": "Заказ Рэнди: эвакуатор на NE 3rd St, Vice City",
+    "guide_slug": "spisok-rendi-gta-6",
+    "guide_url": "https://gta6spot.ru/spisok-rendi-gta-6/"
+  },
+  {
+    "name": "Grotti Itali RSX",
+    "type": "Машина",
+    "class": "Суперкар",
+    "speed": 7.5,
+    "where": "Заказ Рэнди: чаще всего на улицах Vice Beach и Ocean Beach, у отелей и в потоке",
+    "guide_slug": "spisok-rendi-gta-6",
+    "guide_url": "https://gta6spot.ru/spisok-rendi-gta-6/"
+  },
+  {
+    "name": "Granforma Zorrusso",
+    "type": "Машина",
+    "class": "Суперкар",
+    "speed": 7.5,
+    "where": "Парковка Hathaway Apartments в Ocean Beach, миссия Clonin' Keys, Makin' GS",
+    "guide_slug": "spisok-rendi-gta-6",
+    "guide_url": "https://gta6spot.ru/spisok-rendi-gta-6/"
+  },
+  {
+    "name": "Pfister Neon",
+    "type": "Машина",
+    "class": "Спорткар",
+    "speed": 7.1,
+    "where": "—",
+    "guide_slug": "samaya-bystraya-mashina-gta-6",
+    "guide_url": "https://gta6spot.ru/samaya-bystraya-mashina-gta-6/"
+  },
+  {
+    "name": "Pegassi Infernus ’96",
+    "type": "Машина",
+    "class": "Суперкар",
+    "speed": 7.1,
+    "where": "Заказ Рэнди: 7-й уровень парковки у участка Crosstown",
+    "guide_slug": "spisok-rendi-gta-6",
+    "guide_url": "https://gta6spot.ru/spisok-rendi-gta-6/"
+  },
+  {
+    "name": "’95 Grotti Cheetah",
+    "type": "Машина",
+    "class": "Суперкар",
+    "speed": null,
+    "where": "Ultimate Edition: парковка Pegassi Residences, глава 5",
+    "guide_slug": "luchshie-mashiny-gta-6",
+    "guide_url": "https://gta6spot.ru/luchshie-mashiny-gta-6/"
+  },
+  {
+    "name": "Bravado Banshee",
+    "type": "Машина",
+    "class": "—",
+    "speed": null,
+    "where": "Заказ Рэнди: парковка Sweetbay Inn в Capri, ночью около 3:00",
+    "guide_slug": "spisok-rendi-gta-6",
+    "guide_url": "https://gta6spot.ru/spisok-rendi-gta-6/"
+  },
+  {
+    "name": "Ascot Paragon",
+    "type": "Машина",
+    "class": "—",
+    "speed": null,
+    "where": "Заказ Рэнди: парковка у The Banana Hole, Ocean Beach, около 18:00",
+    "guide_slug": "spisok-rendi-gta-6",
+    "guide_url": "https://gta6spot.ru/spisok-rendi-gta-6/"
+  },
+  {
+    "name": "Pegassi Toros",
+    "type": "Машина",
+    "class": "—",
+    "speed": null,
+    "where": "Заказ Рэнди: вход в Pegassi Residences, Tequesta Retreat, около 18:30",
+    "guide_slug": "spisok-rendi-gta-6",
+    "guide_url": "https://gta6spot.ru/spisok-rendi-gta-6/"
+  },
+  {
+    "name": "Pfister Growler",
+    "type": "Машина",
+    "class": "—",
+    "speed": null,
+    "where": "Заказ Рэнди: многоэтажка на Fig St, Ocean Beach, около 17:00",
+    "guide_slug": "spisok-rendi-gta-6",
+    "guide_url": "https://gta6spot.ru/spisok-rendi-gta-6/"
+  },
+  {
+    "name": "Buckingham Windsor Drop",
+    "type": "Машина",
+    "class": "—",
+    "speed": null,
+    "where": "Заказ Рэнди: чаще всего на улицах Vice Beach и Ocean Beach, у отелей и в потоке",
+    "guide_slug": "spisok-rendi-gta-6",
+    "guide_url": "https://gta6spot.ru/spisok-rendi-gta-6/"
+  },
+  {
+    "name": "Buckingham Jubilee",
+    "type": "Машина",
+    "class": "—",
+    "speed": null,
+    "where": "Заказ Рэнди: чаще всего на улицах Vice Beach и Ocean Beach, у отелей и в потоке",
+    "guide_slug": "spisok-rendi-gta-6",
+    "guide_url": "https://gta6spot.ru/spisok-rendi-gta-6/"
+  },
+  {
+    "name": "Gallivanter Baller ST-D",
+    "type": "Машина",
+    "class": "—",
+    "speed": null,
+    "where": "Заказ Рэнди: чаще всего на улицах Vice Beach и Ocean Beach, у отелей и в потоке",
+    "guide_slug": "spisok-rendi-gta-6",
+    "guide_url": "https://gta6spot.ru/spisok-rendi-gta-6/"
+  },
+  {
+    "name": "Benefactor Dubsta",
+    "type": "Машина",
+    "class": "—",
+    "speed": null,
+    "where": "Заказ Рэнди: чаще всего на улицах Vice Beach и Ocean Beach, у отелей и в потоке",
+    "guide_slug": "spisok-rendi-gta-6",
+    "guide_url": "https://gta6spot.ru/spisok-rendi-gta-6/"
+  },
+  {
+    "name": "Ocelot Jugular",
+    "type": "Машина",
+    "class": "—",
+    "speed": null,
+    "where": "Заказ Рэнди: чаще всего на улицах Vice Beach и Ocean Beach, у отелей и в потоке",
+    "guide_slug": "spisok-rendi-gta-6",
+    "guide_url": "https://gta6spot.ru/spisok-rendi-gta-6/"
+  },
+  {
+    "name": "Bravado ’07 Buffalo",
+    "type": "Машина",
+    "class": "Седан",
+    "speed": 5.2,
+    "where": "Угон с улиц и парковок",
+    "guide_slug": "luchshie-mashiny-gta-6",
+    "guide_url": "https://gta6spot.ru/luchshie-mashiny-gta-6/"
+  },
+  {
+    "name": "’67 Vapid Dominator Buggy",
+    "type": "Машина",
+    "class": "Багги",
+    "speed": 5,
+    "where": "Ultimate Edition: Paradise Garage в Watson Bay, глава 2",
+    "guide_slug": "luchshie-mashiny-gta-6",
+    "guide_url": "https://gta6spot.ru/luchshie-mashiny-gta-6/"
+  },
+  {
+    "name": "Emperor Sultan",
+    "type": "Машина",
+    "class": "Спорткар",
+    "speed": 4.9,
+    "where": "Угон с улиц и парковок",
+    "guide_slug": "luchshie-mashiny-gta-6",
+    "guide_url": "https://gta6spot.ru/luchshie-mashiny-gta-6/"
+  },
+  {
+    "name": "Canis Kamacho",
+    "type": "Машина",
+    "class": "Внедорожник",
+    "speed": 3.7,
+    "where": "Угон с улиц и парковок, бездорожье 6.7",
+    "guide_slug": "luchshie-mashiny-gta-6",
+    "guide_url": "https://gta6spot.ru/luchshie-mashiny-gta-6/"
+  },
+  {
+    "name": "Declasse ’98 Burrito",
+    "type": "Машина",
+    "class": "Фургон",
+    "speed": 3.4,
+    "where": "Угон с улиц и парковок",
+    "guide_slug": "luchshie-mashiny-gta-6",
+    "guide_url": "https://gta6spot.ru/luchshie-mashiny-gta-6/"
+  },
+  {
+    "name": "Vapid Speedo",
+    "type": "Машина",
+    "class": "Фургон",
+    "speed": 3.4,
+    "where": "Угон с улиц и парковок",
+    "guide_slug": "luchshie-mashiny-gta-6",
+    "guide_url": "https://gta6spot.ru/luchshie-mashiny-gta-6/"
+  },
+  {
+    "name": "BF Injection",
+    "type": "Машина",
+    "class": "Багги",
+    "speed": null,
+    "where": "—",
+    "guide_slug": "luchshie-mashiny-gta-6",
+    "guide_url": "https://gta6spot.ru/luchshie-mashiny-gta-6/"
+  },
+  {
+    "name": "’55 Vapid Stanier",
+    "type": "Машина",
+    "class": "Классика",
+    "speed": null,
+    "where": "Vintage Vice City Pack: у Ocean View Hotel, Ocean Beach, глава 3",
+    "guide_slug": "luchshie-mashiny-gta-6",
+    "guide_url": "https://gta6spot.ru/luchshie-mashiny-gta-6/"
+  },
+  {
+    "name": "’70 Vapid Ganado",
+    "type": "Машина",
+    "class": "Пикап",
+    "speed": null,
+    "where": "Пикап Джейсона с первой главы",
+    "guide_slug": "luchshie-mashiny-gta-6",
+    "guide_url": "https://gta6spot.ru/luchshie-mashiny-gta-6/"
+  },
+  {
+    "name": "Vapid Moses’ Riata",
+    "type": "Машина",
+    "class": "—",
+    "speed": null,
+    "where": "Продажа $1 800, регистрация $11 250",
+    "guide_slug": "kak-prodat-mashinu-gta-6",
+    "guide_url": "https://gta6spot.ru/kak-prodat-mashinu-gta-6/"
+  },
+  {
+    "name": "Declasse Granger",
+    "type": "Машина",
+    "class": "—",
+    "speed": null,
+    "where": "Продажа $990, регистрация $6 400",
+    "guide_slug": "kak-prodat-mashinu-gta-6",
+    "guide_url": "https://gta6spot.ru/kak-prodat-mashinu-gta-6/"
+  },
+  {
+    "name": "Vapid Montagne XL",
+    "type": "Машина",
+    "class": "—",
+    "speed": null,
+    "where": "Продажа $550, регистрация $3 400",
+    "guide_slug": "kak-prodat-mashinu-gta-6",
+    "guide_url": "https://gta6spot.ru/kak-prodat-mashinu-gta-6/"
+  },
+  {
+    "name": "Willard ’92 Grouse",
+    "type": "Машина",
+    "class": "—",
+    "speed": null,
+    "where": "Продажа $125, регистрация $1 400",
+    "guide_slug": "kak-prodat-mashinu-gta-6",
+    "guide_url": "https://gta6spot.ru/kak-prodat-mashinu-gta-6/"
+  },
+  {
+    "name": "’82 Canis Crawler",
+    "type": "Машина",
+    "class": "Внедорожник",
+    "speed": null,
+    "where": "Миссия Мозеса во второй главе, у здания Traders' Union",
+    "guide_slug": "prohozhdenie-gta-6-glava-2",
+    "guide_url": "https://gta6spot.ru/prohozhdenie-gta-6-glava-2/"
+  },
+  {
+    "name": "’90 Annis Venturas BLVD Elegy",
+    "type": "Машина",
+    "class": "—",
+    "speed": null,
+    "where": "GTA+: гараж в Crosstown с третьей главы",
+    "guide_slug": "nedvizhimost-gta-6",
+    "guide_url": "https://gta6spot.ru/nedvizhimost-gta-6/"
+  },
+  {
+    "name": "Imponte ’77 Phoenix",
+    "type": "Машина",
+    "class": "—",
+    "speed": null,
+    "where": "—",
+    "guide_slug": "kak-perekrasit-mashinu-gta-6",
+    "guide_url": "https://gta6spot.ru/kak-perekrasit-mashinu-gta-6/"
+  },
+  {
+    "name": "Declasse Bobcat XL",
+    "type": "Машина",
+    "class": "Пикап",
+    "speed": null,
+    "where": "—",
+    "guide_slug": "gta-6-pashalki",
+    "guide_url": "https://gta6spot.ru/gta-6-pashalki/"
+  },
+  {
+    "name": "Nagasaki SFB 1000",
+    "type": "Мотоцикл",
+    "class": "Спортбайк",
+    "speed": 7.1,
+    "where": "Угон в Capri по GameRant, маршрут в статье",
+    "guide_slug": "motocikly-gta-6",
+    "guide_url": "https://gta6spot.ru/motocikly-gta-6/"
+  },
+  {
+    "name": "Principe Alvino V1",
+    "type": "Мотоцикл",
+    "class": "Спортбайк",
+    "speed": 6.9,
+    "where": "Ездит по улицам Леониды, угоняется как обычная машина",
+    "guide_slug": "motocikly-gta-6",
+    "guide_url": "https://gta6spot.ru/motocikly-gta-6/"
+  },
+  {
+    "name": "Nagasaki Carbon RS",
+    "type": "Мотоцикл",
+    "class": "Спортбайк",
+    "speed": 6.7,
+    "where": "В городе",
+    "guide_slug": "motocikly-gta-6",
+    "guide_url": "https://gta6spot.ru/motocikly-gta-6/"
+  },
+  {
+    "name": "Western Sovereign 107",
+    "type": "Мотоцикл",
+    "class": "Чоппер",
+    "speed": 4.9,
+    "where": "Миссия Pilot Pete",
+    "guide_slug": "motocikly-gta-6",
+    "guide_url": "https://gta6spot.ru/motocikly-gta-6/"
+  },
+  {
+    "name": "Western Nightblade",
+    "type": "Мотоцикл",
+    "class": "Чоппер",
+    "speed": 4.4,
+    "where": "Мотоклуб The Final Chapter в Ambrosia, задание Моисея",
+    "guide_slug": "motocikly-gta-6",
+    "guide_url": "https://gta6spot.ru/motocikly-gta-6/"
+  },
+  {
+    "name": "Western Zombie Bobber",
+    "type": "Мотоцикл",
+    "class": "Чоппер",
+    "speed": 4.4,
+    "where": "Чит за все криминальные испытания",
+    "guide_slug": "motocikly-gta-6",
+    "guide_url": "https://gta6spot.ru/motocikly-gta-6/"
+  },
+  {
+    "name": "Maibatsu Manchez",
+    "type": "Мотоцикл",
+    "class": "Оффроуд",
+    "speed": 3.9,
+    "where": "Гонка Billy «Thrillbillies»",
+    "guide_slug": "motocikly-gta-6",
+    "guide_url": "https://gta6spot.ru/motocikly-gta-6/"
+  },
+  {
+    "name": "Maibatsu Sanchez",
+    "type": "Мотоцикл",
+    "class": "Оффроуд",
+    "speed": 3.9,
+    "where": "Чит за 5 криминальных испытаний",
+    "guide_slug": "motocikly-gta-6",
+    "guide_url": "https://gta6spot.ru/motocikly-gta-6/"
+  },
+  {
+    "name": "Dinka ’72 Enduro",
+    "type": "Мотоцикл",
+    "class": "Оффроуд",
+    "speed": 3.9,
+    "where": "Ultimate Edition: у дома Джейсона, только глава 1",
+    "guide_slug": "motocikly-gta-6",
+    "guide_url": "https://gta6spot.ru/motocikly-gta-6/"
+  },
+  {
+    "name": "LCC AVArus",
+    "type": "Мотоцикл",
+    "class": "Чоппер",
+    "speed": 3.6,
+    "where": "—",
+    "guide_slug": "motocikly-gta-6",
+    "guide_url": "https://gta6spot.ru/motocikly-gta-6/"
+  },
+  {
+    "name": "Nagasaki Street Blazer",
+    "type": "Мотоцикл",
+    "class": "Багги",
+    "speed": 2.8,
+    "where": "Гонка на багги в Boon Speedway",
+    "guide_slug": "motocikly-gta-6",
+    "guide_url": "https://gta6spot.ru/motocikly-gta-6/"
+  },
+  {
+    "name": "Dinka Verus",
+    "type": "Мотоцикл",
+    "class": "Багги",
+    "speed": 2.8,
+    "where": "Глава 1, рыбацкий лагерь",
+    "guide_slug": "motocikly-gta-6",
+    "guide_url": "https://gta6spot.ru/motocikly-gta-6/"
+  },
+  {
+    "name": "Nagasaki Nimbe",
+    "type": "Мотоцикл",
+    "class": "Скутер",
+    "speed": 2.6,
+    "where": "В городе",
+    "guide_slug": "motocikly-gta-6",
+    "guide_url": "https://gta6spot.ru/motocikly-gta-6/"
+  },
+  {
+    "name": "Taci Ragno",
+    "type": "Мотоцикл",
+    "class": "Скутер",
+    "speed": 2.6,
+    "where": "Пляж Vinewood Beach, у дорожки от дома престарелых Sands of Time",
+    "guide_slug": "motocikly-gta-6",
+    "guide_url": "https://gta6spot.ru/motocikly-gta-6/"
+  },
+  {
+    "name": "Bravado Aphid",
+    "type": "Мотоцикл",
+    "class": "Оффроуд",
+    "speed": 2.1,
+    "where": "Две стоянки на карте, угоняется с дороги",
+    "guide_slug": "motocikly-gta-6",
+    "guide_url": "https://gta6spot.ru/motocikly-gta-6/"
+  },
+  {
+    "name": "Shift-E Fan-E",
+    "type": "Мотоцикл",
+    "class": "Электросамокат",
+    "speed": 0.7,
+    "where": "Аренда за $10 через BuckMe",
+    "guide_slug": "motocikly-gta-6",
+    "guide_url": "https://gta6spot.ru/motocikly-gta-6/"
+  },
+  {
+    "name": "Maibatsu Boomazoom",
+    "type": "Мотоцикл",
+    "class": "Электроскутер",
+    "speed": 0.2,
+    "where": "Чит-код",
+    "guide_slug": "motocikly-gta-6",
+    "guide_url": "https://gta6spot.ru/motocikly-gta-6/"
+  },
+  {
+    "name": "Declasse Ambulance",
+    "type": "Служебная",
+    "class": "Скорая",
+    "speed": 3,
+    "where": "Миссия Ambulance Chaser, глава 2",
+    "guide_slug": "sluzhebnye-mashiny-gta-6",
+    "guide_url": "https://gta6spot.ru/sluzhebnye-mashiny-gta-6/"
+  },
+  {
+    "name": "Hauners Brigade",
+    "type": "Служебная",
+    "class": "Полицейский бронефургон",
+    "speed": 1.6,
+    "where": "Конвои полиции, бездорожье 5.4",
+    "guide_slug": "sluzhebnye-mashiny-gta-6",
+    "guide_url": "https://gta6spot.ru/sluzhebnye-mashiny-gta-6/"
+  },
+  {
+    "name": "Brute Police Riot",
+    "type": "Служебная",
+    "class": "Бронеавтомобиль",
+    "speed": null,
+    "where": "Крупные происшествия",
+    "guide_slug": "sluzhebnye-mashiny-gta-6",
+    "guide_url": "https://gta6spot.ru/sluzhebnye-mashiny-gta-6/"
+  },
+  {
+    "name": "MTL Pumper",
+    "type": "Служебная",
+    "class": "Пожарная",
+    "speed": null,
+    "where": "Только чит",
+    "guide_slug": "sluzhebnye-mashiny-gta-6",
+    "guide_url": "https://gta6spot.ru/sluzhebnye-mashiny-gta-6/"
+  },
+  {
+    "name": "Hauners Rhino",
+    "type": "Военная",
+    "class": "Танк",
+    "speed": null,
+    "where": "Авиабаза Mile Zero Air Station на Goose Key, сразу 3 звезды",
+    "guide_slug": "gde-najti-tank-gta-6",
+    "guide_url": "https://gta6spot.ru/gde-najti-tank-gta-6/"
+  },
+  {
+    "name": "Hauners APC",
+    "type": "Военная",
+    "class": "Бронетранспортёр",
+    "speed": null,
+    "where": "Авиабаза Mile Zero Air Station на Goose Key",
+    "guide_slug": "samolety-vertolety-lodki-gta-6",
+    "guide_url": "https://gta6spot.ru/samolety-vertolety-lodki-gta-6/"
+  },
+  {
+    "name": "Hauners P-996 Lazer",
+    "type": "Военная",
+    "class": "Истребитель",
+    "speed": null,
+    "where": "Авиабаза Mile Zero Air Station на Goose Key, сразу 4 звезды; ещё чит за все испытания",
+    "guide_slug": "samolety-vertolety-lodki-gta-6",
+    "guide_url": "https://gta6spot.ru/samolety-vertolety-lodki-gta-6/"
+  },
+  {
+    "name": "Bottcher Buzzard",
+    "type": "Военная",
+    "class": "Военный вертолёт",
+    "speed": null,
+    "where": "Авиабаза Mile Zero Air Station на Goose Key",
+    "guide_slug": "samolety-vertolety-lodki-gta-6",
+    "guide_url": "https://gta6spot.ru/samolety-vertolety-lodki-gta-6/"
+  },
+  {
+    "name": "Mammoth Patriot",
+    "type": "Военная",
+    "class": "Военный вертолёт",
+    "speed": null,
+    "where": "Авиабаза Mile Zero Air Station на Goose Key",
+    "guide_slug": "samolety-vertolety-lodki-gta-6",
+    "guide_url": "https://gta6spot.ru/samolety-vertolety-lodki-gta-6/"
+  },
+  {
+    "name": "Bottcher 015A",
+    "type": "Военная",
+    "class": "Военный вертолёт",
+    "speed": null,
+    "where": "Авиабаза Mile Zero Air Station на Goose Key",
+    "guide_slug": "samolety-vertolety-lodki-gta-6",
+    "guide_url": "https://gta6spot.ru/samolety-vertolety-lodki-gta-6/"
+  },
+  {
+    "name": "Hauners Cargobob",
+    "type": "Военная",
+    "class": "Военный вертолёт",
+    "speed": null,
+    "where": "—",
+    "guide_slug": "samolety-vertolety-lodki-gta-6",
+    "guide_url": "https://gta6spot.ru/samolety-vertolety-lodki-gta-6/"
+  },
+  {
+    "name": "Mammoth Dodo",
+    "type": "Самолёт",
+    "class": "Гидросамолёт",
+    "speed": null,
+    "where": "Southwind, у Sherwin Boatworks и Chicki's Tiki Bar: в ангаре",
+    "guide_slug": "samolety-vertolety-lodki-gta-6",
+    "guide_url": "https://gta6spot.ru/samolety-vertolety-lodki-gta-6/"
+  },
+  {
+    "name": "Bottcher Duster",
+    "type": "Самолёт",
+    "class": "Биплан",
+    "speed": null,
+    "where": "Аэродромы к югу от Key Lento, в Mariana и Kelly County",
+    "guide_slug": "samolety-vertolety-lodki-gta-6",
+    "guide_url": "https://gta6spot.ru/samolety-vertolety-lodki-gta-6/"
+  },
+  {
+    "name": "Lapwing Mallard",
+    "type": "Самолёт",
+    "class": "Винтовой",
+    "speed": null,
+    "where": "Ваш после линии Кайла МакКитрика; ещё чит",
+    "guide_slug": "samolety-vertolety-lodki-gta-6",
+    "guide_url": "https://gta6spot.ru/samolety-vertolety-lodki-gta-6/"
+  },
+  {
+    "name": "Lapwing 300-H",
+    "type": "Самолёт",
+    "class": "Винтовой",
+    "speed": null,
+    "where": "—",
+    "guide_slug": "samolety-vertolety-lodki-gta-6",
+    "guide_url": "https://gta6spot.ru/samolety-vertolety-lodki-gta-6/"
+  },
+  {
+    "name": "Lapwing Mammatus",
+    "type": "Самолёт",
+    "class": "Винтовой",
+    "speed": null,
+    "where": "—",
+    "guide_slug": "samolety-vertolety-lodki-gta-6",
+    "guide_url": "https://gta6spot.ru/samolety-vertolety-lodki-gta-6/"
+  },
+  {
+    "name": "Lapwing Nimbus",
+    "type": "Самолёт",
+    "class": "Реактивный",
+    "speed": null,
+    "where": "—",
+    "guide_slug": "samolety-vertolety-lodki-gta-6",
+    "guide_url": "https://gta6spot.ru/samolety-vertolety-lodki-gta-6/"
+  },
+  {
+    "name": "Buckingham Maverick",
+    "type": "Вертолёт",
+    "class": "Лёгкий",
+    "speed": null,
+    "where": "Southwind, у Sherwin Boatworks и Chicki's Tiki Bar: на причале",
+    "guide_slug": "samolety-vertolety-lodki-gta-6",
+    "guide_url": "https://gta6spot.ru/samolety-vertolety-lodki-gta-6/"
+  },
+  {
+    "name": "Buckingham Supervolito",
+    "type": "Вертолёт",
+    "class": "Средний",
+    "speed": null,
+    "where": "—",
+    "guide_slug": "samolety-vertolety-lodki-gta-6",
+    "guide_url": "https://gta6spot.ru/samolety-vertolety-lodki-gta-6/"
+  },
+  {
+    "name": "Nagasaki Sea Sparrow",
+    "type": "Вертолёт",
+    "class": "Садится на воду",
+    "speed": null,
+    "where": "Чит за пять испытаний на исследование",
+    "guide_slug": "samolety-vertolety-lodki-gta-6",
+    "guide_url": "https://gta6spot.ru/samolety-vertolety-lodki-gta-6/"
+  },
+  {
+    "name": "Shitzu Squalo",
+    "type": "Лодка",
+    "class": "Катер",
+    "speed": null,
+    "where": "Ultimate Edition: причал Washington Beach, глава 4",
+    "guide_slug": "samolety-vertolety-lodki-gta-6",
+    "guide_url": "https://gta6spot.ru/samolety-vertolety-lodki-gta-6/"
+  },
+  {
+    "name": "Crest Kayak",
+    "type": "Лодка",
+    "class": "Каяк",
+    "speed": null,
+    "where": "Ultimate Edition: канал у дома Джейсона, только глава 1",
+    "guide_slug": "samolety-vertolety-lodki-gta-6",
+    "guide_url": "https://gta6spot.ru/samolety-vertolety-lodki-gta-6/"
+  },
+  {
+    "name": "BF Bandito",
+    "type": "Машина",
+    "class": "Багги",
+    "speed": null,
+    "where": "Задание Мозеса: гоняет по кругу в поисковой зоне Buckskin Swamp",
+    "guide_slug": "bf-bandito-gta-6",
+    "guide_url": "https://gta6spot.ru/bf-bandito-gta-6/"
+  },
+  {
+    "name": "Declasse Vamos",
+    "type": "Машина",
+    "class": "Маслкар",
+    "speed": null,
+    "where": "Сарай с кодом 2727, цепочка Steal Vehicle для Мозеса",
+    "guide_slug": "declasse-vamos-gta-6",
+    "guide_url": "https://gta6spot.ru/declasse-vamos-gta-6/"
+  },
+  {
+    "name": "Truffade Andrew Node’s Thrax",
+    "type": "Машина",
+    "class": "Суперкар",
+    "speed": null,
+    "where": "Бесплатно: глюк на Starfish Island или No Flusher Tags",
+    "guide_slug": "truffade-thrax-gta-6",
+    "guide_url": "https://gta6spot.ru/truffade-thrax-gta-6/"
+  },
+  {
+    "name": "Declasse Ghosts Exposed Parkland",
+    "type": "Машина",
+    "class": "Универсал",
+    "speed": null,
+    "where": "Пасхалка «Охотников за привидениями»: дом с хэллоуинским декором в Capri",
+    "guide_slug": "ecto-1-gta-6",
+    "guide_url": "https://gta6spot.ru/ecto-1-gta-6/"
+  },
+  {
+    "name": "Maibatsu Highwayman Sanchez",
+    "type": "Мотоцикл",
+    "class": "Оффроуд",
+    "speed": null,
+    "where": "Билли присылает SMS после Thrillbillies, метка в Port Gellhorn",
+    "guide_slug": "motocikly-gta-6",
+    "guide_url": "https://gta6spot.ru/motocikly-gta-6/"
+  },
+  {
+    "name": "Maibatsu Tropical Manchez",
+    "type": "Мотоцикл",
+    "class": "Оффроуд",
+    "speed": null,
+    "where": "Склад PTT Youngin$ в Southside, розовый байк у гаражной двери",
+    "guide_slug": "eris-fresh-dsg-i-tropical-manchez-gta-6",
+    "guide_url": "https://gta6spot.ru/eris-fresh-dsg-i-tropical-manchez-gta-6/"
+  },
+  {
+    "name": "LCC Monarch Avarus",
+    "type": "Мотоцикл",
+    "class": "Чоппер",
+    "speed": null,
+    "where": "Двор логова байкеров The Final Chapter за баром The Thirsty Wolf",
+    "guide_slug": "ograblenie-ukrytiya-bajkerov-gta-6",
+    "guide_url": "https://gta6spot.ru/ograblenie-ukrytiya-bajkerov-gta-6/"
+  }
+]
